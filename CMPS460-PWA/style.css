@@ -1,0 +1,5 @@
+body { margin:0; font-family:Arial; text-align:center; background:#f2f2f2; }
+header { padding:25px; background:black; color:white; }
+button { padding:12px 20px; border-radius:6px; border:none; background:black; color:white; cursor:pointer; margin-top:30px; font-size:16px; }
+button.hidden { display:none; }
+footer { margin-top:40px; color:#333; }
