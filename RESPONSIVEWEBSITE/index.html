@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>AmariDoc — Elite Portfolio</title>
+<link rel='stylesheet' href='styles.css'>
+</head>
+<body>
+
+<!-- MOBILE MENU -->
+<div id='mobileMenu' class='mobile-menu'>
+  <a href='#hero'>Home</a>
+  <a href='#showcase'>Showcase</a>
+  <a href='#about'>About</a>
+  <a href='#contact'>Contact</a>
+</div>
+
+<!-- HEADER -->
+<header class='glass'>
+    <img src='images/logo.png' class='logo'>
+    <nav class='desktop-nav'>
+        <a href='#hero'>Home</a>
+        <a href='#showcase'>Showcase</a>
+        <a href='#about'>About</a>
+        <a href='#contact'>Contact</a>
+    </nav>
+    <div class='hamburger' onclick='toggleMenu()'>
+        <span></span><span></span><span></span>
+    </div>
+</header>
+
+<!-- HERO -->
+<section id='hero'>
+    <div class='hero-bg'></div>
+    <div class='hero-content fade-up'>
+        <h1>Where Design Meets Emotion</h1>
+        <p>Elite visuals • Responsive architecture • Cinematic presentation</p>
+        <a href='#showcase' class='btn glow'>Enter Portfolio</a>
+    </div>
+</section>
+
+<!-- SHOWCASE -->
+<section id='showcase' class='section'>
+    <h2 class='section-title fade-up'>Elite Showcase</h2>
+
+    <div class='grid'>
+        <div class='card parallax-card'>
+            <img src='images/project1.png'>
+            <h3>Cinematic UI Panel</h3>
+            <p>A bold interface with depth-layered shadows and movement.</p>
+            <button class='btn small'>View</button>
+        </div>
+
+        <div class='card parallax-card'>
+            <img src='images/project2.png'>
+            <h3>Artist Motion Landing</h3>
+            <p>Floating elements, micro-animations, and smooth-snap scrolling.</p>
+            <button class='btn small'>View</button>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id='about' class='section dark'>
+    <h2 class='section-title fade-up'>Who Is AmariDoc?</h2>
+    <p class='about-text fade-up delay'>
+        A creator blending music, motion, and software into modern digital stories.
+        Every pixel, animation, and layout is crafted to feel alive.
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer id='contact'>
+    <p>© 2025 AmariDoc • Elite Edition Portfolio</p>
+    <p>Email: <a href='mailto:amariidoc@gmail.com'>amariidoc@gmail.com</a></p>
+</footer>
+
+<script src='script.js'></script>
+</body>
+</html>
